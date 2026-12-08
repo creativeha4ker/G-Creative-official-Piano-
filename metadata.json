@@ -1,0 +1,6 @@
+{
+  "name": "G-Creative Piano Game",
+  "description": "Professional interactive piano game and music studio by G-Creative with multitouch keyboard, Web Audio synthesis, falling tile arcade mode, guided lessons, timed challenges, MIDI support, and offline PWA playback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

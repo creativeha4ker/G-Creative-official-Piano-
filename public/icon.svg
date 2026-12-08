@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" fill="none">
+  <rect width="512" height="512" rx="108" fill="#07090F"/>
+  <rect x="28" y="28" width="456" height="456" rx="88" stroke="url(#borderGrad)" stroke-width="6"/>
+  <rect x="92" y="136" width="328" height="240" rx="22" fill="#0F1420" stroke="#1E293B" stroke-width="6"/>
+  <!-- White keys -->
+  <rect x="108" y="152" width="54" height="208" rx="8" fill="#F8FAFC"/>
+  <rect x="168" y="152" width="54" height="208" rx="8" fill="#F8FAFC"/>
+  <rect x="228" y="152" width="54" height="208" rx="8" fill="#F8FAFC"/>
+  <rect x="288" y="152" width="54" height="208" rx="8" fill="#F8FAFC"/>
+  <rect x="348" y="152" width="54" height="208" rx="8" fill="#F8FAFC"/>
+  <!-- Black keys -->
+  <rect x="147" y="152" width="36" height="126" rx="6" fill="#0B1120"/>
+  <rect x="207" y="152" width="36" height="126" rx="6" fill="#0B1120"/>
+  <rect x="327" y="152" width="36" height="126" rx="6" fill="#0B1120"/>
+  <!-- Neon highlight key -->
+  <rect x="228" y="152" width="54" height="208" rx="8" fill="url(#keyGlow)" fill-opacity="0.35"/>
+  <!-- G-Creative Accent Arc -->
+  <path d="M132 108C196 76 316 76 380 108" stroke="url(#arcGrad)" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="256" cy="418" r="14" fill="#F59E0B"/>
+  <defs>
+    <linearGradient id="borderGrad" x1="28" y1="28" x2="484" y2="484" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="arcGrad" x1="132" y1="92" x2="380" y2="92" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="0.5" stop-color="#A855F7"/>
+      <stop offset="1" stop-color="#F59E0B"/>
+    </linearGradient>
+    <linearGradient id="keyGlow" x1="255" y1="152" x2="255" y2="360" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#38BDF8"/>
+      <stop offset="1" stop-color="#A855F7"/>
+    </linearGradient>
+  </defs>
+</svg>
